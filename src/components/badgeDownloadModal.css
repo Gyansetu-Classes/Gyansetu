@@ -19,6 +19,12 @@
   position: relative;
   width: 100%;
   max-width: 460px;
+  /* A phone held sideways is shorter than the badge + buttons: scroll the
+     card instead of cutting the actions off. */
+  max-height: calc(100vh - 3rem);
+  max-height: calc(100dvh - 3rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   background: var(--gs-surface-container-lowest);
   border-radius: var(--gs-radius-xl);
   box-shadow: var(--gs-shadow-3);
@@ -126,6 +132,18 @@
 }
 
 @media (max-width: 420px) {
+  .badge-modal-overlay {
+    padding: 0.75rem;
+  }
+
+  .badge-modal {
+    padding: 1.25rem 1rem;
+  }
+
+  .badge-modal__title {
+    padding: 0 2rem;
+  }
+
   .badge-modal__actions {
     grid-template-columns: repeat(2, 1fr);
   }

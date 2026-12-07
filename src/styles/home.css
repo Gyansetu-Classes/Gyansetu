@@ -63,7 +63,8 @@
 }
 
 .home-hero-text {
-  flex: 1 1 340px;
+  flex: 1 1 min(340px, 100%);
+  min-width: 0;
 }
 
 .home-tagline {
@@ -115,7 +116,7 @@
 
 .home-hero-image {
   position: relative;
-  flex: 1 1 320px;
+  flex: 1 1 min(320px, 100%);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -192,7 +193,7 @@
 
 .home-stats-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
   gap: 1.5rem;
   text-align: center;
 }
@@ -331,7 +332,7 @@
 }
 
 .home-challenge-text {
-  flex: 1 1 320px;
+  flex: 1 1 min(320px, 100%);
 }
 
 .home-challenge-text .home-tagline {
@@ -404,7 +405,7 @@
 
 .home-features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: 1.5rem;
 }
 
@@ -474,7 +475,7 @@
 
 .home-class-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
   gap: 1.5rem;
 }
 
@@ -592,7 +593,7 @@
 
 .home-testimonials-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
   gap: 1.5rem;
 }
 
@@ -693,7 +694,57 @@
     display: none;
   }
 
+  .home-hero {
+    padding: 2.5rem 0 3.5rem;
+  }
+
   .home-hero-text h1 {
     font-size: 2rem;
+  }
+
+  .home-hero-text p {
+    font-size: 1rem;
+  }
+
+  .home-hero-image {
+    min-height: 0;
+  }
+
+  .home-features,
+  .home-classes,
+  .home-steps,
+  .home-testimonials,
+  .home-cta {
+    padding: 2.5rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-hero-text h1 {
+    font-size: 1.75rem;
+  }
+
+  /* Full-width buttons are easier to hit and can't overflow a narrow screen. */
+  .home-hero-actions .gs-btn,
+  .home-challenge-cta {
+    flex: 1 1 100%;
+  }
+
+  .home-challenge {
+    padding: 2rem 0;
+  }
+
+  .home-challenge-text h2,
+  .home-cta h2 {
+    font-size: 1.4rem;
+  }
+
+  .stat-card__value {
+    font-size: 1.6rem;
+  }
+
+  .home-hero-image__badge {
+    width: 46px;
+    height: 46px;
   }
 }

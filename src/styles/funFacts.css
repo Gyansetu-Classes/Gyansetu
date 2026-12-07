@@ -176,6 +176,12 @@
   align-items: center;
   gap: 1rem;
   margin-bottom: 1.1rem;
+  /* Keeps the title clear of the sparkle pinned to the slide's top-right. */
+  padding-right: 1.9rem;
+}
+
+.fun-facts-viewer__slide-header > div:last-child {
+  min-width: 0;
 }
 
 .fun-facts-viewer__slide-eyebrow {
@@ -259,6 +265,7 @@
 }
 
 .fun-fact-card__breadcrumb {
+  overflow-wrap: anywhere;
   font-family: var(--gs-font-heading);
   font-size: 1.45rem;
   font-weight: 800;
@@ -364,19 +371,50 @@
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 640px) {
+  /* Side arrows would eat ~100px of a ~320px screen and squeeze the slide
+     into a narrow column. Put the slide on top and the arrows underneath. */
   .fun-facts-viewer__stage {
-    gap: 0.4rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "slide slide slide"
+      "prev . next";
+    gap: 0.9rem 0.5rem;
+    align-items: center;
+  }
+
+  .fun-facts-viewer__slide-wrap {
+    grid-area: slide;
+  }
+
+  .fun-facts-viewer__arrow--prev {
+    grid-area: prev;
+  }
+
+  .fun-facts-viewer__arrow--next {
+    grid-area: next;
   }
 
   .fun-facts-viewer__arrow {
-    width: 36px;
-    height: 36px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fun-facts-viewer__slide {
+    min-height: 320px;
+    padding: 1.25rem 1.1rem 1.1rem;
   }
 
-  .fun-facts-viewer__slide {
-    min-height: 340px;
-    padding: 1.25rem 1.1rem 1.1rem;
+  .fun-facts-viewer__slide-header {
+    gap: 0.75rem;
+    padding-right: 1.6rem;
+  }
+
+  .fun-fact-card__paragraph {
+    font-size: 1rem;
   }
 
   .fun-fact-card__icon {

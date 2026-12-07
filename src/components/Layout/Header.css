@@ -261,7 +261,10 @@
   display: none;
 }
 
-@media (max-width: 768px) {
+/* 960px (not 768px): the six links plus theme / profile / share controls
+   need roughly 850px to sit on one row, so tablets and small laptops would
+   otherwise have the nav colliding with the logo and the action buttons. */
+@media (max-width: 960px) {
   .gs-nav {
     display: none;
   }
@@ -270,12 +273,25 @@
     display: flex;
   }
 
+  /* The profile chip and share button live in the dropdown menu on small
+     screens (see Header.jsx); keeping them in the bar too is what made the
+     header overflow and overlap on phones. */
+  .gs-header-actions > .gs-profile-chip,
+  .gs-header-actions > .gs-share-wrap {
+    display: none;
+  }
+
   .gs-nav-mobile {
     display: flex;
     flex-direction: column;
     background: var(--gs-primary);
     border-top: 1px solid color-mix(in srgb, var(--gs-on-primary) 15%, transparent);
     padding: 0.5rem 1.5rem 1rem;
+    /* A tall menu on a short (landscape) phone must scroll, not run off-screen. */
+    max-height: calc(100vh - 4rem);
+    max-height: calc(100dvh - 4rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     transform-origin: top;
     animation: gs-nav-mobile-in 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   }
@@ -288,7 +304,7 @@
   .gs-nav-mobile a {
     color: color-mix(in srgb, var(--gs-on-primary) 90%, transparent);
     text-decoration: none;
-    padding: 0.6rem 0;
+    padding: 0.8rem 0;
     font-size: 1rem;
     font-family: var(--gs-font-body);
     font-weight: 600;
@@ -310,5 +326,25 @@
     .gs-nav-mobile {
       animation: none;
     }
+  }
+}
+
+@media (max-width: 480px) {
+  .gs-nav-mobile {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .gs-logo {
+    font-size: 1.05rem;
+    gap: 0.45rem;
+  }
+
+  .gs-logo__img {
+    height: 32px;
+  }
+
+  .gs-header-actions {
+    gap: 0.25rem;
   }
 }

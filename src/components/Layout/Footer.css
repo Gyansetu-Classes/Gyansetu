@@ -91,6 +91,9 @@
 
 .gs-footer-col .gs-footer-contact-row a {
   margin: 0;
+  min-width: 0;
+  /* Long e-mail addresses must wrap instead of pushing past the screen edge. */
+  overflow-wrap: anywhere;
 }
 
 .gs-footer-bottom {
@@ -109,5 +112,9 @@
     grid-template-columns: 1fr;
     gap: 1.75rem;
     padding: 2.5rem 0 1.5rem;
+  }
+
+  .gs-footer {
+    margin-top: 5rem;
   }
 }

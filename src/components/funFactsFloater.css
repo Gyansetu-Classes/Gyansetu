@@ -91,3 +91,17 @@
     animation: none;
   }
 }
+
+/* On phones the chat panel spans nearly the full width; it has to cover this
+   button rather than have the two overlap. (Chat is z-index 40.) */
+@media (max-width: 640px) {
+  .fun-facts-floater__button {
+    z-index: 39;
+    width: 52px;
+    height: 52px;
+  }
+
+  .fun-facts-floater__sparkle {
+    font-size: 22px;
+  }
+}

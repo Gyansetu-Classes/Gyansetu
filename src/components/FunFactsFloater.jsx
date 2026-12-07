@@ -26,8 +26,12 @@ function clampToViewport(pos) {
 }
 
 function defaultPosition() {
+  // On a phone the bottom-right corner belongs to the chat launcher, and a
+  // bottom-centre button would sit on top of page content, so dock to the
+  // bottom-left there. Wider screens keep the original bottom-centre dock.
+  const narrow = window.innerWidth < 640;
   return clampToViewport({
-    x: window.innerWidth / 2 - BUTTON_SIZE / 2,
+    x: narrow ? 14 : window.innerWidth / 2 - BUTTON_SIZE / 2,
     y: window.innerHeight - BUTTON_SIZE - 24,
   });
 }

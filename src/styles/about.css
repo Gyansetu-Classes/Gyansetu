@@ -28,7 +28,7 @@
 
 .about-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
   gap: 1.5rem;
 }
 
@@ -52,4 +52,10 @@
 
 .about-card p {
   color: var(--gs-on-surface-variant);
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 2rem 0 2.25rem;
+  }
 }

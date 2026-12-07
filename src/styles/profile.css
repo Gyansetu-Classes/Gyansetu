@@ -22,6 +22,7 @@
   width: 100%;
   max-width: 420px;
   max-height: calc(100vh - 3rem);
+  max-height: calc(100dvh - 3rem);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -296,6 +297,14 @@
   transform: translateY(-1px);
 }
 
+.gs-profile-chip > span:first-child {
+  /* A long name must truncate, not push the other header controls out. */
+  max-width: 11ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .gs-profile-chip__avatar {
   display: inline-flex;
   align-items: center;
@@ -309,9 +318,70 @@
 
 .gs-nav-mobile__profile {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem;
   margin-top: 0.5rem;
   padding-top: 0.5rem;
   border-top: 1px solid color-mix(in srgb, var(--gs-on-primary) 15%, transparent);
+}
+
+@media (max-width: 480px) {
+  .profile-modal-overlay {
+    padding: 0.75rem;
+  }
+
+  .profile-modal__header {
+    padding: 1.4rem 1.1rem 0;
+  }
+
+  /* Leave room for the absolutely-positioned close button. */
+  .profile-modal__title {
+    padding-right: 2rem;
+  }
+
+  .profile-modal__body {
+    padding: 0 1.1rem 1.25rem;
+  }
+
+  /* 16px stops iOS Safari zooming the page when the field is focused. */
+  .profile-modal__input {
+    font-size: 16px;
+  }
+
+  .profile-modal__avatars {
+    gap: 0.4rem;
+  }
+
+  .profile-modal__avatar {
+    width: 42px;
+    height: 42px;
+  }
+
+  /* The tooltip is centred on its avatar, so on the first/last column it
+     would be clipped by the modal's edge. Anchor it to the whole avatar row
+     instead and let it span the row's width. */
+  .profile-modal__avatars {
+    position: relative;
+  }
+
+  .profile-modal__avatar-wrap {
+    position: static;
+  }
+
+  .profile-modal__avatar-tooltip {
+    left: 0;
+    right: 0;
+    width: auto;
+    transform: translateY(4px);
+  }
+
+  .profile-modal__avatar-wrap:hover .profile-modal__avatar-tooltip,
+  .profile-modal__avatar-wrap:focus-within .profile-modal__avatar-tooltip {
+    transform: translateY(0);
+  }
+
+  .profile-modal__avatar-tooltip::after {
+    display: none;
+  }
 }

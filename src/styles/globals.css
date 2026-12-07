@@ -14,10 +14,17 @@ html {
      sideways; reserving the gutter keeps page changes rock steady. It has to
      live on the scrolling element, which is <html>. */
   scrollbar-gutter: stable;
+  /* Stops iOS Safari inflating text after an orientation change. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
+  /* Safety net: if one stray element is ever wider than the screen, the page
+     must not become sideways-scrollable on a phone. `clip` (unlike `hidden`)
+     does not turn <body> into a scroll container, so sticky stays sticky. */
+  overflow-x: clip;
   font-family: var(--gs-font-body);
   color: var(--gs-on-surface-variant);
   background-color: var(--gs-background);
@@ -53,6 +60,13 @@ button {
   font-family: inherit;
 }
 
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
 img {
   /* An image without intrinsic space collapses and then pushes the layout
      when it decodes — this is the single biggest source of load-time jump. */
@@ -64,6 +78,24 @@ img {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 1.5rem;
+}
+
+@media (max-width: 480px) {
+  /* Left/right only — the shorthand would also zero the vertical padding of
+     elements that combine .gs-container with their own (e.g. the header). */
+  .gs-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Comfortable tap targets on touch screens (44px is the usual minimum). */
+@media (hover: none) and (pointer: coarse) {
+  .gs-btn,
+  .filter-chip,
+  .view-toggle__btn {
+    min-height: 44px;
+  }
 }
 
 /* ============================================================
