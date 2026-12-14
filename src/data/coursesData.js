@@ -40,9 +40,11 @@
 // Leave a content array empty ([]) if you have nothing to add yet — the
 // page will just show "No <type> available for this chapter yet."
 //
-// Lecture videos below were imported from "Youtube Videos List.xlsx"
-// (the `id` on each lecture is the YouTube video ID). Notes/tests/books
-// are still empty — add them the same way once that folder is shared.
+// Lecture videos below were imported from "Youtube Videos List.xlsx", then
+// kept in sync with "Gyansetu Playlist.xlsx" as new videos/chapters are
+// uploaded (the `id` on each lecture is the YouTube video ID). Notes/tests
+// are still empty for most chapters — add them the same way once that
+// folder is shared.
 
 export const classes = [
   {
@@ -426,6 +428,46 @@ export const classes = [
                   "id": "I2y8EnL23nc",
                   "title": "Class 9 Mathematics – Chapter 8 | Properties of Parallelogram | Theorems 8.1–8.7 | Gyan Setu",
                   "youtubeUrl": "https://www.youtube.com/watch?v=I2y8EnL23nc"
+                },
+                {
+                  "id": "QPuROomYjwQ",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Theorems Revision & Examples | Part 1 | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=QPuROomYjwQ"
+                },
+                {
+                  "id": "WR5ToeGvG6I",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Theorems Revision & Examples | Part 2 | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=WR5ToeGvG6I"
+                },
+                {
+                  "id": "LhR_yqDWzpY",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Exercise 8.1 (Part 1) NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=LhR_yqDWzpY"
+                },
+                {
+                  "id": "j4VjrLaW16U",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Exercise 8.1 (Part 2) NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=j4VjrLaW16U"
+                },
+                {
+                  "id": "99OcYP3KTX4",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Exercise 8.1 (Part 3) NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=99OcYP3KTX4"
+                },
+                {
+                  "id": "dTAwlKAtSO0",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Midpoint Theorem | Theorem 7.8 & 7.9 | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=dTAwlKAtSO0"
+                },
+                {
+                  "id": "dhVXvh4WOxU",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Ex - 8.2 (Part 1) | Midpoint Theorem | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=dhVXvh4WOxU"
+                },
+                {
+                  "id": "uEOocBO_fRk",
+                  "title": "Class 9 Mathematics – Chapter 8 | Quadrilaterals | Ex - 8.2 (Part 2) | Midpoint Theorem | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=uEOocBO_fRk"
                 }
               ],
               "notes": [],
@@ -437,6 +479,58 @@ export const classes = [
                   "fileUrl": "/documents/class-9/books/chapter-8.pdf"
                 }
               ]
+            }
+          },
+          {
+            "id": "ch-9",
+            "chapterNumber": 9,
+            "title": "Circles",
+            "content": {
+              "lectures": [
+                {
+                  "id": "xR6iKhKMn0M",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Introduction & Parts of a Circle | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=xR6iKhKMn0M"
+                },
+                {
+                  "id": "HJF2u_7UM8w",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Theorems 9.1 & 9.2 | Proofs & Examples | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=HJF2u_7UM8w"
+                },
+                {
+                  "id": "IG1RMsqZl4E",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Exercise 9.1 NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=IG1RMsqZl4E"
+                },
+                {
+                  "id": "fFb4-x27hP4",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Theorems 9.3–9.6 | Proofs & Concepts | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=fFb4-x27hP4"
+                },
+                {
+                  "id": "jzUz_55KzR0",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Exercise - 9.2 (Part 1) | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=jzUz_55KzR0"
+                },
+                {
+                  "id": "OLEIeyIGFcE",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Ex - 9.2 (Part 2) | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=OLEIeyIGFcE"
+                },
+                {
+                  "id": "dSIfvRKg3Uw",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Ex - 9.2 (Part 3) | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=dSIfvRKg3Uw"
+                },
+                {
+                  "id": "j6klNH5pSyg",
+                  "title": "Class 9 Mathematics – Chapter 9 | Circles | Chords, Arcs & Theorems 9.7–9.9 | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=j6klNH5pSyg"
+                }
+              ],
+              "notes": [],
+              "tests": [],
+              "books": []
             }
           }
         ]
@@ -833,6 +927,16 @@ export const classes = [
                   "id": "QtAStKm6JVg",
                   "title": "Class 10 Mathematics – Chapter 6 | Triangles | Exercise 6.3 NCERT Solutions (Part-4) | Gyan Setu",
                   "youtubeUrl": "https://www.youtube.com/watch?v=QtAStKm6JVg"
+                },
+                {
+                  "id": "RV-0L84_M0E",
+                  "title": "Class 10 Mathematics – Chapter 6 | Triangles | Exercise 6.3 NCERT Solutions (Part-5) | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=RV-0L84_M0E"
+                },
+                {
+                  "id": "XXOqVBvonJ8",
+                  "title": "Class 10 Mathematics – Chapter 6 | Triangles | Exercise 6.3 NCERT Solutions (Final Part) | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=XXOqVBvonJ8"
                 }
               ],
               "notes": [],
@@ -844,6 +948,125 @@ export const classes = [
                   "fileUrl": "/documents/class-10/books/chapter-6.pdf"
                 }
               ]
+            }
+          },
+          {
+            "id": "ch-7",
+            "chapterNumber": 7,
+            "title": "Coordinate Geometry",
+            "content": {
+              "lectures": [
+                {
+                  "id": "ymg9kSgYAOM",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Basics of Coordinates & Plane | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=ymg9kSgYAOM"
+                },
+                {
+                  "id": "xbDSzxxOWs8",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Distance Formula | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=xbDSzxxOWs8"
+                },
+                {
+                  "id": "5xeg6KNDbho",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Distance Formula Example | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=5xeg6KNDbho"
+                },
+                {
+                  "id": "AMGCd0IEt4M",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Ex 7.1 Part 1 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=AMGCd0IEt4M"
+                },
+                {
+                  "id": "-OV3E-iAsa4",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Ex 7.1 Part 3 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=-OV3E-iAsa4"
+                },
+                {
+                  "id": "BNFUuYl_lnQ",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Exercise 7.1 Part 5 | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=BNFUuYl_lnQ"
+                },
+                {
+                  "id": "cx_2At85PgI",
+                  "title": "Class 10 Mathematics – Chapter 7 | Coordinate Geometry | Exercise 7.1 Part 6 | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=cx_2At85PgI"
+                },
+                {
+                  "id": "Hx5hhrMQsS0",
+                  "title": "Class 10 Mathematics – Chapter 7 | Section Formula | Applications, Variations & Examples | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=Hx5hhrMQsS0"
+                },
+                {
+                  "id": "q0fbCKrXYpc",
+                  "title": "Class 10 Mathematics – Chapter 7 | Exercise 7.2 Part 1 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=q0fbCKrXYpc"
+                },
+                {
+                  "id": "rLkrp0m8nZs",
+                  "title": "Class 10 Mathematics – Chapter 7 | Exercise 7.2 Part 2 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=rLkrp0m8nZs"
+                }
+              ],
+              "notes": [],
+              "tests": [],
+              "books": []
+            }
+          },
+          {
+            "id": "ch-8",
+            "chapterNumber": 8,
+            "title": "Introduction to Trigonometry",
+            "content": {
+              "lectures": [
+                {
+                  "id": "r14sSrqkNH8",
+                  "title": "Class 10 Mathematics – Ch 8 | Introduction to Trigonometry | Basics & Ratios | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=r14sSrqkNH8"
+                },
+                {
+                  "id": "sxlZvOxxFlk",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometric Ratios & Relations | Solved Examples | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=sxlZvOxxFlk"
+                },
+                {
+                  "id": "4V4eiKyD2zY",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometry | Exercise 8.1 Part 1 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=4V4eiKyD2zY"
+                },
+                {
+                  "id": "iONsmTyX8xg",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometry | Exercise 8.1 Part 2 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=iONsmTyX8xg"
+                },
+                {
+                  "id": "y88LEfWTB44",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometry | Exercise 8.1 Part 3 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=y88LEfWTB44"
+                },
+                {
+                  "id": "KHb7hJ5E8vw",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometric Ratios at Specific Angles | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=KHb7hJ5E8vw"
+                },
+                {
+                  "id": "1USyywjXsXU",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometry | Exercise 8.2 Part 1 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=1USyywjXsXU"
+                },
+                {
+                  "id": "5gSLL5JbsiU",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometry | Exercise 8.2 Part 2 | NCERT Solutions | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=5gSLL5JbsiU"
+                },
+                {
+                  "id": "BMMj1CJ5n7c",
+                  "title": "Class 10 Mathematics – Chapter 8 | Trigonometry | Exercise 8.2 Part 3 | NCERT Solution | Gyan Setu",
+                  "youtubeUrl": "https://www.youtube.com/watch?v=BMMj1CJ5n7c"
+                }
+              ],
+              "notes": [],
+              "tests": [],
+              "books": []
             }
           }
         ]
