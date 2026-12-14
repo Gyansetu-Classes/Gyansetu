@@ -97,6 +97,19 @@ import IMG_W7_L4_Q10 from "../assets/images/quiz/week7/l4-q10-altitude-hypotenus
 import IMG_W7_L4_Q11 from "../assets/images/quiz/week7/l4-q11-crossed-poles.webp";
 import IMG_W7_L4_Q12 from "../assets/images/quiz/week7/l4-q12-clock-tower.webp";
 
+import IMG_W8_L1_Q8 from "../assets/images/quiz/week8/l1-q8-parallelogram-diagonals.webp";
+import IMG_W8_L2_Q6 from "../assets/images/quiz/week8/l2-q6-rhombus-diagonal.webp";
+import IMG_W8_L2_Q7 from "../assets/images/quiz/week8/l2-q7-midpoint-theorem-triangle.webp";
+import IMG_W8_L2_Q8 from "../assets/images/quiz/week8/l2-q8-isosceles-trapezium.webp";
+import IMG_W8_L3_Q5 from "../assets/images/quiz/week8/l3-q5-parallelogram-diagonals-algebra.webp";
+import IMG_W8_L3_Q6 from "../assets/images/quiz/week8/l3-q6-kite-angles.webp";
+import IMG_W8_L3_Q8 from "../assets/images/quiz/week8/l3-q8-rhombus-on-grid.webp";
+import IMG_W8_L3_Q11 from "../assets/images/quiz/week8/l3-q11-parallelogram-trisect-diagonal.webp";
+import IMG_W8_L4_Q4 from "../assets/images/quiz/week8/l4-q4-circumscribed-quadrilateral.webp";
+import IMG_W8_L4_Q6 from "../assets/images/quiz/week8/l4-q6-midpoint-quadrilateral-rectangle.webp";
+import IMG_W8_L4_Q8 from "../assets/images/quiz/week8/l4-q8-parallelogram-similar-triangles.webp";
+import IMG_W8_L4_Q11 from "../assets/images/quiz/week8/l4-q11-trapezium-field.webp";
+
 export const challenges = {
   weekly: [
     {
@@ -3889,7 +3902,7 @@ export const challenges = {
       title: "Week 7 Challenge: Triangles — Congruence & Similarity",
       description:
         "A 4-level, 65-question challenge covering congruence (SAS, ASA, AAS, SSS, RHS, CPCT), isosceles and equilateral triangles, similar figures, the Basic Proportionality Theorem and its converse, AA/SSS/SAS similarity, shadows and scale, and a clock-tower case study — Class 9 & 10.",
-      active: true,
+      active: false,
       levels: [
         {
           level: 1,
@@ -4517,6 +4530,617 @@ export const challenges = {
               imageUrl: IMG_W7_L4_Q12,
               correctAnswer: "30 m",
               acceptedAnswers: ["30", "30.0", "30 metres", "30 meters"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "w8",
+      title: "Week 8 Challenge: Quadrilaterals & Properties",
+      description:
+        "A 4-level, 60-question challenge covering the angle sum of a quadrilateral, parallelogram properties and their converses, the rectangle/rhombus/square/kite/trapezium family, diagonal properties, the mid-point theorem and its converse, and Class 10 links to BPT in trapezia, similar triangles, coordinates, and tangents to a circle — Class 9 & 10.",
+      active: true,
+      levels: [
+        {
+          level: 1,
+          passPercent: 60,
+          questions: [
+            {
+              id: "w8-l1-q1",
+              type: "mcq",
+              question: "The sum of the four interior angles of any quadrilateral is:",
+              options: ["360°", "180°", "270°", "540°"],
+              correctAnswer: "360°",
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q2",
+              type: "typed",
+              question: "In a parallelogram ABCD (vertices taken in order), ∠A = ∠_____.",
+              correctAnswer: "C",
+              acceptedAnswers: ["∠C", "angle C", "Angle C"],
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q3",
+              type: "mcq",
+              question: "A parallelogram in which one angle is a right angle is called a:",
+              options: ["rhombus", "kite", "trapezium", "rectangle"],
+              correctAnswer: "rectangle",
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q4",
+              type: "mcq",
+              question: "Which property do the diagonals of every parallelogram have?",
+              options: [
+                "They are equal in length",
+                "They bisect each other",
+                "They are perpendicular to each other",
+                "They bisect the angles at the vertices",
+              ],
+              correctAnswer: "They bisect each other",
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q5",
+              type: "typed",
+              question: "A quadrilateral with all four sides equal and all four angles equal to 90° is called a _____.",
+              correctAnswer: "square",
+              acceptedAnswers: ["a square", "Square"],
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q6",
+              type: "mcq",
+              question: "A quadrilateral in which exactly one pair of opposite sides is parallel is called a:",
+              options: ["parallelogram", "trapezium", "rhombus", "rectangle"],
+              correctAnswer: "trapezium",
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q7",
+              type: "mcq",
+              question: "The diagonals of parallelogram ABCD meet at O. If A is (2, 4) and C is (6, 10), the coordinates of O are:",
+              options: ["(8, 14)", "(2, 3)", "(4, 6)", "(4, 7)"],
+              correctAnswer: "(4, 7)",
+              marks: 1,
+            },
+            {
+              id: "w8-l1-q8",
+              type: "mcq",
+              question:
+                "In the figure, ABCD is a parallelogram whose diagonals AC and BD meet at O. OA = 6 cm and OB = 4 cm. The value of AC + BD is:",
+              imageUrl: IMG_W8_L1_Q8,
+              options: ["10 cm", "12 cm", "24 cm", "20 cm"],
+              correctAnswer: "20 cm",
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l1-q9",
+              type: "typed",
+              question: "Three angles of a quadrilateral measure 85°, 95° and 70°. The fourth angle is _____.",
+              correctAnswer: "110°",
+              acceptedAnswers: ["110", "110 degrees"],
+              marks: 2,
+            },
+            {
+              id: "w8-l1-q10",
+              type: "mcq",
+              question: "The adjacent sides of a parallelogram are 9 cm and 6 cm. Its perimeter is:",
+              options: ["15 cm", "30 cm", "54 cm", "36 cm"],
+              correctAnswer: "30 cm",
+              marks: 2,
+            },
+            {
+              id: "w8-l1-q11",
+              type: "mcq",
+              question:
+                "Raj sketches a plot ABCD on a grid where 1 unit = 1 m. A(2, 3) and B(5, 7) are adjacent corners. The length of side AB is:",
+              options: ["7 m", "25 m", "5 m", "12 m"],
+              correctAnswer: "5 m",
+              marks: 2,
+            },
+            {
+              id: "w8-l1-q12",
+              type: "typed",
+              question:
+                "In trapezium ABCD, AB ∥ DC. A line EF drawn parallel to AB meets the non-parallel sides AD and BC at E and F. If AE = 3 cm, ED = 2 cm and BF = 6 cm, then FC = _____ cm.",
+              correctAnswer: "4",
+              acceptedAnswers: ["4 cm"],
+              marks: 2,
+            },
+            {
+              id: "w8-l1-q13",
+              type: "typed",
+              question: "In a parallelogram ABCD, ∠A = (2x + 10)° and ∠B = (3x − 20)°. Then ∠C = _____.",
+              correctAnswer: "86°",
+              acceptedAnswers: ["86", "86 degrees"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l1-q14",
+              type: "mcq",
+              question:
+                "In △ABC, AB = 12 cm, BC = 14 cm and CA = 10 cm. D, E and F are the mid-points of BC, CA and AB respectively. The perimeter of △DEF is:",
+              options: ["18 cm", "36 cm", "9 cm", "21 cm"],
+              correctAnswer: "18 cm",
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l1-q15",
+              type: "typed",
+              question:
+                "A quadrilateral ABCD circumscribes a circle (each side touches the circle). If AB = 9 cm, BC = 7 cm and CD = 6 cm, the perimeter of ABCD is _____ cm.",
+              correctAnswer: "30",
+              acceptedAnswers: ["30 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+          ],
+        },
+        {
+          level: 2,
+          passPercent: 60,
+          questions: [
+            {
+              id: "w8-l2-q1",
+              type: "mcq",
+              question: "If the diagonals of a quadrilateral bisect each other, then the quadrilateral must be a:",
+              options: ["kite", "rectangle", "isosceles trapezium", "parallelogram"],
+              correctAnswer: "parallelogram",
+              marks: 1,
+            },
+            {
+              id: "w8-l2-q2",
+              type: "mcq",
+              question: "Which statement about the diagonals of a rhombus is true?",
+              options: [
+                "They are always equal in length",
+                "They bisect each other at right angles",
+                "They bisect each other but are never perpendicular",
+                "They are perpendicular but do not bisect each other",
+              ],
+              correctAnswer: "They bisect each other at right angles",
+              marks: 1,
+            },
+            {
+              id: "w8-l2-q3",
+              type: "typed",
+              question: "The diagonals of a rectangle are _____ in length.",
+              correctAnswer: "equal",
+              acceptedAnswers: ["equal to each other", "the same", "same", "equal in length"],
+              marks: 1,
+            },
+            {
+              id: "w8-l2-q4",
+              type: "mcq",
+              question: "Which quadrilateral has all four sides equal, but its angles need not be right angles?",
+              options: ["Rectangle", "Square", "Rhombus", "Trapezium"],
+              correctAnswer: "Rhombus",
+              marks: 1,
+            },
+            {
+              id: "w8-l2-q5",
+              type: "mcq",
+              question: "Which of the following pairs of figures is always similar?",
+              options: ["Any two squares", "Any two rectangles", "Any two rhombuses", "A square and a rhombus"],
+              correctAnswer: "Any two squares",
+              marks: 1,
+            },
+            {
+              id: "w8-l2-q6",
+              type: "mcq",
+              question:
+                "In the figure, ABCD is a rhombus and its diagonal AC makes ∠BAC = 35°. The measure of ∠ADC is:",
+              imageUrl: IMG_W8_L2_Q6,
+              options: ["70°", "35°", "110°", "55°"],
+              correctAnswer: "110°",
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l2-q7",
+              type: "typed",
+              question:
+                "In the figure, D and E are the mid-points of sides AB and AC of △ABC. If DE = (3x − 2) cm and BC = (8x − 10) cm, then BC = _____ cm.",
+              imageUrl: IMG_W8_L2_Q7,
+              correctAnswer: "14",
+              acceptedAnswers: ["14 cm"],
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l2-q8",
+              type: "mcq",
+              question:
+                "In the figure, ABCD is a trapezium with AB ∥ DC and AD = BC. If ∠ADC = 115°, then ∠ABC is:",
+              imageUrl: IMG_W8_L2_Q8,
+              options: ["65°", "115°", "25°", "75°"],
+              correctAnswer: "65°",
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l2-q9",
+              type: "typed",
+              question: "The angles of a quadrilateral PQRS are in the ratio 2 : 3 : 3 : 4. The largest angle is _____.",
+              correctAnswer: "120°",
+              acceptedAnswers: ["120", "120 degrees"],
+              marks: 2,
+            },
+            {
+              id: "w8-l2-q10",
+              type: "typed",
+              question:
+                "The diagonals AC and BD of a trapezium ABCD, with AB ∥ DC, meet at O. If AO = 6 cm, OC = 4 cm and AB = 9 cm, then DC = _____ cm.",
+              correctAnswer: "6",
+              acceptedAnswers: ["6 cm"],
+              marks: 2,
+            },
+            {
+              id: "w8-l2-q11",
+              type: "mcq",
+              question:
+                "A(0, 0), B(4, 0), C(4, 3) and D(0, 3) are the vertices of a rectangle. The length of its diagonal AC is:",
+              options: ["7 units", "25 units", "5 units", "12 units"],
+              correctAnswer: "5 units",
+              marks: 2,
+            },
+            {
+              id: "w8-l2-q12",
+              type: "typed",
+              question: "In parallelogram ABCD, the bisectors of ∠A and ∠B meet at P. Then ∠APB = _____.",
+              correctAnswer: "90°",
+              acceptedAnswers: ["90", "90 degrees", "a right angle", "right angle"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l2-q13",
+              type: "mcq",
+              question: "The diagonals AC and BD of a rectangle ABCD meet at O. If ∠AOB = 70°, then ∠OAD is:",
+              options: ["35°", "55°", "70°", "45°"],
+              correctAnswer: "35°",
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l2-q14",
+              type: "mcq",
+              question:
+                "The vertices of a quadrilateral ABCD, taken in order, are A(0, 0), B(4, 2), C(3, 4) and D(−1, 2). Which statement is correct?",
+              options: [
+                "ABCD is a square",
+                "ABCD is a rectangle but not a square",
+                "ABCD is a rhombus",
+                "ABCD is a trapezium that is not a parallelogram",
+              ],
+              correctAnswer: "ABCD is a rectangle but not a square",
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l2-q15",
+              type: "typed",
+              question:
+                "Meena has a rectangular photograph measuring 12 cm by 8 cm. She enlarges it to a similar rectangle whose perimeter is 80 cm. The shorter side of the enlarged photograph is _____ cm.",
+              correctAnswer: "16",
+              acceptedAnswers: ["16 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+          ],
+        },
+        {
+          level: 3,
+          passPercent: 70,
+          questions: [
+            {
+              id: "w8-l3-q1",
+              type: "mcq",
+              question:
+                "The quadrilateral formed by joining, in order, the mid-points of the sides of any quadrilateral is always a:",
+              options: ["rectangle", "rhombus", "parallelogram", "square"],
+              correctAnswer: "parallelogram",
+              marks: 1,
+            },
+            {
+              id: "w8-l3-q2",
+              type: "mcq",
+              question: "If the diagonals of a parallelogram are equal, then the parallelogram must be a:",
+              options: ["rectangle", "rhombus", "square", "kite"],
+              correctAnswer: "rectangle",
+              marks: 1,
+            },
+            {
+              id: "w8-l3-q3",
+              type: "typed",
+              question: "The diagonals of a kite are _____ to each other.",
+              correctAnswer: "perpendicular",
+              acceptedAnswers: [
+                "perpendicular to each other",
+                "at right angles",
+                "right angles",
+                "at right angles to each other",
+                "⊥",
+              ],
+              marks: 1,
+            },
+            {
+              id: "w8-l3-q4",
+              type: "mcq",
+              question:
+                "The diagonals AC and BD of a quadrilateral ABCD meet at O, and AO : OC = BO : OD. Which of the following must be true?",
+              options: ["AD ∥ BC", "AB = DC", "AC = BD", "AB ∥ DC"],
+              correctAnswer: "AB ∥ DC",
+              marks: 1,
+            },
+            {
+              id: "w8-l3-q5",
+              type: "mcq",
+              question:
+                "In the figure, the diagonals of parallelogram ABCD meet at O. AO = (3x + 2) cm and OC = (5x − 6) cm. The length of AC is:",
+              imageUrl: IMG_W8_L3_Q5,
+              options: ["28 cm", "14 cm", "56 cm", "20 cm"],
+              correctAnswer: "28 cm",
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l3-q6",
+              type: "typed",
+              question:
+                "In the figure, ABCD is a kite with AB = AD and CB = CD. ∠BAD = 80° and ∠BCD = 120°. Then ∠ABC = _____.",
+              imageUrl: IMG_W8_L3_Q6,
+              correctAnswer: "80°",
+              acceptedAnswers: ["80", "80 degrees"],
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l3-q7",
+              type: "typed",
+              question: "The diagonal AC of a parallelogram ABCD bisects ∠A. If ∠A = 76°, then ∠ACB = _____.",
+              correctAnswer: "38°",
+              acceptedAnswers: ["38", "38 degrees"],
+              marks: 2,
+            },
+            {
+              id: "w8-l3-q8",
+              type: "typed",
+              question:
+                "In the figure, the vertices of rhombus ABCD are plotted on a grid, where 1 unit = 1 cm. The perimeter of ABCD is _____ cm.",
+              imageUrl: IMG_W8_L3_Q8,
+              correctAnswer: "20",
+              acceptedAnswers: ["20 cm"],
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l3-q9",
+              type: "typed",
+              question:
+                "A parallelogram ABCD circumscribes a circle (every side touches the circle). If AB = 7.5 cm, then the perimeter of ABCD is _____ cm.",
+              correctAnswer: "30",
+              acceptedAnswers: ["30 cm"],
+              marks: 2,
+            },
+            {
+              id: "w8-l3-q10",
+              type: "typed",
+              question: "In △ABC, ∠C = 90° and AB = 17 cm. M is the mid-point of the hypotenuse AB. Then CM = _____ cm.",
+              correctAnswer: "8.5",
+              acceptedAnswers: ["8.5 cm", "17/2", "17/2 cm"],
+              marks: 2,
+            },
+            {
+              id: "w8-l3-q11",
+              type: "typed",
+              question:
+                "In the figure, ABCD is a parallelogram, E and F are the mid-points of AB and CD, and the diagonal BD = 18 cm. AF and EC cut BD at P and Q. Then PQ = _____ cm.",
+              imageUrl: IMG_W8_L3_Q11,
+              correctAnswer: "6",
+              acceptedAnswers: ["6 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l3-q12",
+              type: "mcq",
+              question: "The diagonals of a rhombus are 16 cm and 30 cm long. Its perimeter is:",
+              options: ["17 cm", "46 cm", "68 cm", "92 cm"],
+              correctAnswer: "68 cm",
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l3-q13",
+              type: "typed",
+              question:
+                "The vertices of a parallelogram PQRS, taken in order, are P(−1, 2), Q(3, y), R(x, 8) and S(1, 7). Then x + y = _____.",
+              correctAnswer: "8",
+              acceptedAnswers: ["x + y = 8"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l3-q14",
+              type: "typed",
+              question:
+                "In trapezium ABCD, AB ∥ DC. Points E on AD and F on BC are such that EF ∥ AB. If AE = x cm, ED = (x + 3) cm, BF = 4 cm and FC = 6 cm, then AD = _____ cm.",
+              correctAnswer: "15",
+              acceptedAnswers: ["15 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l3-q15",
+              type: "typed",
+              question:
+                "ABCD is a rectangle with AB = 8 cm and BC = 6 cm. The perpendicular from B to the diagonal AC meets AC at P. Then BP = _____ cm.",
+              correctAnswer: "4.8",
+              acceptedAnswers: ["4.8 cm", "24/5", "24/5 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+          ],
+        },
+        {
+          level: 4,
+          passPercent: 70,
+          questions: [
+            {
+              id: "w8-l4-q1",
+              type: "mcq",
+              question: "Which quadrilateral has diagonals that are equal and also bisect each other at right angles?",
+              options: ["Rhombus", "Rectangle", "Kite", "Square"],
+              correctAnswer: "Square",
+              marks: 1,
+            },
+            {
+              id: "w8-l4-q2",
+              type: "mcq",
+              question:
+                "In △ABC, D is the mid-point of AB and DE ∥ BC, with E on AC. By the Basic Proportionality Theorem, AE : EC equals:",
+              options: ["1 : 2", "1 : 1", "2 : 1", "1 : 3"],
+              correctAnswer: "1 : 1",
+              marks: 1,
+            },
+            {
+              id: "w8-l4-q3",
+              type: "typed",
+              question:
+                "The diagonals of a rectangle are 14 cm long and they intersect at an angle of 60°. The length of the shorter side of the rectangle is _____ cm.",
+              correctAnswer: "7",
+              acceptedAnswers: ["7 cm"],
+              marks: 2,
+            },
+            {
+              id: "w8-l4-q4",
+              type: "mcq",
+              question:
+                "In the figure, quadrilateral ABCD circumscribes a circle. AB = 10 cm, BC = 9 cm and CD = 6 cm. The length of AD is:",
+              imageUrl: IMG_W8_L4_Q4,
+              options: ["13 cm", "5 cm", "8 cm", "7 cm"],
+              correctAnswer: "7 cm",
+              marks: 2,
+              timeLimitSeconds: 75,
+            },
+            {
+              id: "w8-l4-q5",
+              type: "mcq",
+              question:
+                "ABCD is an isosceles trapezium with AB ∥ DC, AB = 17 cm, DC = 7 cm and AD = BC = 13 cm. The distance between the parallel sides AB and DC is:",
+              options: ["10 cm", "12 cm", "13 cm", "5 cm"],
+              correctAnswer: "12 cm",
+              marks: 2,
+            },
+            {
+              id: "w8-l4-q6",
+              type: "typed",
+              question:
+                "In the figure, P, Q, R and S are the mid-points of the sides AB, BC, CD and DA of quadrilateral ABCD. Its diagonals satisfy AC = 12 cm, BD = 16 cm and AC ⊥ BD. The area of quadrilateral PQRS is _____ cm².",
+              imageUrl: IMG_W8_L4_Q6,
+              correctAnswer: "48",
+              acceptedAnswers: ["48 cm²", "48 sq cm", "48 square cm", "48 cm2"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l4-q7",
+              type: "typed",
+              question:
+                "In parallelogram ABCD, AB = 10 cm and AD = 6 cm. The bisector of ∠A meets DC at E. Then EC = _____ cm.",
+              correctAnswer: "4",
+              acceptedAnswers: ["4 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l4-q8",
+              type: "typed",
+              question:
+                "In the figure, ABCD is a parallelogram. P lies on AB with AP = 4 cm and PB = 6 cm; DP meets the diagonal AC at Q. If AC = 21 cm, then AQ = _____ cm.",
+              imageUrl: IMG_W8_L4_Q8,
+              correctAnswer: "6",
+              acceptedAnswers: ["6 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l4-q9",
+              type: "typed",
+              question:
+                "ABCD is a parallelogram with AB = 9 cm and AD = 8 cm. The side AD is extended beyond D to a point E such that DE = 4 cm, and BE meets CD at F. Then CF = _____ cm.",
+              correctAnswer: "6",
+              acceptedAnswers: ["6 cm"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l4-q10",
+              type: "typed",
+              question:
+                "A(1, 3), B(4, 7) and C(8, 4) are three consecutive vertices of a square ABCD. The length of its diagonal BD is _____ units (leave the answer in surd form).",
+              correctAnswer: "5√2",
+              acceptedAnswers: ["√50", "5sqrt2", "5 sqrt 2", "5√2 units", "5 root 2", "sqrt50"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l4-q11",
+              type: "typed",
+              question:
+                "[Case Study: Gurpreet's Trapezium Field] Gurpreet's field ABCD is shaped like a trapezium with AB ∥ DC. AB = 80 m runs along the road and DC = 48 m runs along a river bank. He digs an irrigation canal EF from E, the mid-point of AD, to a point F on BC, so that EF ∥ AB. The side BC is 50 m long. Then FC = _____ m.",
+              imageUrl: IMG_W8_L4_Q11,
+              correctAnswer: "25",
+              acceptedAnswers: ["25 m"],
+              marks: 1,
+            },
+            {
+              id: "w8-l4-q12",
+              type: "mcq",
+              question: "[Case Study: Gurpreet's Trapezium Field] The length of the canal EF is:",
+              imageUrl: IMG_W8_L4_Q11,
+              options: ["128 m", "56 m", "64 m", "16 m"],
+              correctAnswer: "64 m",
+              marks: 2,
+            },
+            {
+              id: "w8-l4-q13",
+              type: "mcq",
+              question:
+                "[Case Study: Gurpreet's Trapezium Field] He also plans a second canal GH, parallel to AB, with G on AD and H on BC such that AG : GD = 1 : 3. The point H divides BC so that BH : HC equals:",
+              imageUrl: IMG_W8_L4_Q11,
+              options: ["1 : 3", "3 : 1", "1 : 4", "1 : 2"],
+              correctAnswer: "1 : 3",
+              marks: 2,
+            },
+            {
+              id: "w8-l4-q14",
+              type: "typed",
+              question: "[Case Study: Gurpreet's Trapezium Field] The length of the second canal GH is _____ m.",
+              imageUrl: IMG_W8_L4_Q11,
+              correctAnswer: "72",
+              acceptedAnswers: ["72 m"],
+              marks: 3,
+              timeLimitSeconds: 90,
+            },
+            {
+              id: "w8-l4-q15",
+              type: "typed",
+              question:
+                "[Case Study: Gurpreet's Trapezium Field] Digging costs ₹250 per metre. The total cost of digging both canals, EF and GH, is ₹_____.",
+              imageUrl: IMG_W8_L4_Q11,
+              correctAnswer: "34000",
+              acceptedAnswers: ["34,000", "Rs 34000", "Rs. 34000", "₹34000", "₹34,000", "Rs 34,000", "34000 rupees"],
               marks: 3,
               timeLimitSeconds: 90,
             },
